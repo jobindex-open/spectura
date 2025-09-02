@@ -11,7 +11,7 @@ import (
 	"time"
 	"slices"
 
-	"github.com/jobindex/spectura/xlib"
+	"github.com/jobindex-open/spectura/xlib"
 )
 
 // A CacheEntry wraps a PNG-encoded image to stored in a Cache. The screenshot

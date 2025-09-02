@@ -12,7 +12,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/jobindex/spectura/xlib"
+	"github.com/jobindex-open/spectura/xlib"
 )
 
 type RenderableInfo struct {

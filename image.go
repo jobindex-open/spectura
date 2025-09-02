@@ -19,8 +19,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/jobindex/spectura/decap"
-	"github.com/jobindex/spectura/xlib"
+	"github.com/jobindex-open/spectura/decap"
+	"github.com/jobindex-open/spectura/xlib"
 )
 
 const (
